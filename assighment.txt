@@ -1,0 +1,30 @@
+class Laptop {
+  int id;
+  String name;
+  int ram;
+
+  Laptop(this.id, this.name, this.ram);
+
+  void printDetails() {
+    print('----------------------------------');
+    print('Laptop ID: $id');
+    print('Laptop Name: $name');
+    print('RAM (GB): $ram');
+    print('----------------------------------');
+  }
+}
+
+void main() {
+  Laptop laptop1 = Laptop(101, 'Dell XPS 13', 16);
+  Laptop laptop2 = Laptop(102, 'MacBook Pro 14', 32);
+  Laptop laptop3 = Laptop(103, 'HP Spectre x360', 8);
+
+  print('--- Details for Laptop 1 ---');
+  laptop1.printDetails();
+
+  print('\n--- Details for Laptop 2 ---');
+  laptop2.printDetails();
+
+  print('\n--- Details for Laptop 3 ---');
+  laptop3.printDetails();
+}
